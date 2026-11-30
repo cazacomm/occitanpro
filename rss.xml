@@ -6,13 +6,22 @@
     <description>Réseautage, recommandation entre professionnels et vie du club d'entrepreneurs des Hautes-Pyrénées.</description>
     <language>fr-FR</language>
     <copyright>Occitan Pro</copyright>
-    <lastBuildDate>Mon, 23 Nov 2026 09:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0200</lastBuildDate>
     <atom:link href="https://occitanpro.com/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://occitanpro.com/assets/logo.jpg</url>
       <title>Blog Occitan Pro</title>
       <link>https://occitanpro.com/blog/</link>
     </image>
+
+    <item>
+      <title>Le rôle des clubs d'entrepreneurs locaux</title>
+      <link>https://occitanpro.com/blog/role-clubs-entrepreneurs-vallee-adour/</link>
+      <guid isPermaLink="true">https://occitanpro.com/blog/role-clubs-entrepreneurs-vallee-adour/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0200</pubDate>
+      <category>Réseau local</category>
+      <description>Dans la vallée de l'Adour, les clubs d'entrepreneurs comme Occitan Pro jouent un rôle crucial dans le développement des affaires locales. En réunissant une vingtaine d'entrepreneurs des Hautes-Pyrénées, ces clubs favorisent l'échange, la collaboration et la croissance, contribuant ainsi à dynamiser le tissu…</description>
+    </item>
 
     <item>
       <title>Les pièges à éviter pour les entrepreneurs débutants</title>
