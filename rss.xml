@@ -6,13 +6,22 @@
     <description>Réseautage, recommandation entre professionnels et vie du club d'entrepreneurs des Hautes-Pyrénées.</description>
     <language>fr-FR</language>
     <copyright>Occitan Pro</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:00:00 +0200</lastBuildDate>
     <atom:link href="https://occitanpro.com/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://occitanpro.com/assets/logo.jpg</url>
       <title>Blog Occitan Pro</title>
       <link>https://occitanpro.com/blog/</link>
     </image>
+
+    <item>
+      <title>Étendre son réseau pro localement</title>
+      <link>https://occitanpro.com/blog/comment-optimiser-reseau-professionnel-hautes-pyrenees/</link>
+      <guid isPermaLink="true">https://occitanpro.com/blog/comment-optimiser-reseau-professionnel-hautes-pyrenees/</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0200</pubDate>
+      <category>Réseau local</category>
+      <description>Dans les Hautes-Pyrénées, développer un réseau professionnel solide est essentiel pour les entrepreneurs locaux. Que vous soyez à Tarbes, Orleix ou dans la vallée de l'Adour, des stratégies ciblées peuvent vous aider à maximiser vos relations d'affaires. Découvrez comment le club Occitan Pro facilite cette démarche…</description>
+    </item>
 
     <item>
       <title>Le rôle des clubs d'entrepreneurs locaux</title>
