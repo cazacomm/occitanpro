@@ -32,7 +32,7 @@
 
   <url>
     <loc>https://occitanpro.com/blog/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -159,6 +159,13 @@
   <url>
     <loc>https://occitanpro.com/blog/comment-optimiser-reseau-professionnel-hautes-pyrenees/</loc>
     <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://occitanpro.com/blog/atouts-tpe-artisanale-65/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

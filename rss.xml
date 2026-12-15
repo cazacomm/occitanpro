@@ -6,13 +6,22 @@
     <description>Réseautage, recommandation entre professionnels et vie du club d'entrepreneurs des Hautes-Pyrénées.</description>
     <language>fr-FR</language>
     <copyright>Occitan Pro</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 09:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:00:00 +0200</lastBuildDate>
     <atom:link href="https://occitanpro.com/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://occitanpro.com/assets/logo.jpg</url>
       <title>Blog Occitan Pro</title>
       <link>https://occitanpro.com/blog/</link>
     </image>
+
+    <item>
+      <title>Pourquoi choisir une TPE artisanale dans le 65 ?</title>
+      <link>https://occitanpro.com/blog/atouts-tpe-artisanale-65/</link>
+      <guid isPermaLink="true">https://occitanpro.com/blog/atouts-tpe-artisanale-65/</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0200</pubDate>
+      <category>Réseau local</category>
+      <description>Dans les Hautes-Pyrénées, les petites entreprises artisanales jouent un rôle essentiel dans l'économie locale. Leur taille humaine et leur savoir-faire unique en font des acteurs incontournables. Ancrées dans le tissu local, elles bénéficient d'une proximité avec leurs clients qui favorise des échanges authentiques…</description>
+    </item>
 
     <item>
       <title>Étendre son réseau pro localement</title>
