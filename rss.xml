@@ -6,13 +6,22 @@
     <description>Réseautage, recommandation entre professionnels et vie du club d'entrepreneurs des Hautes-Pyrénées.</description>
     <language>fr-FR</language>
     <copyright>Occitan Pro</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 09:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0200</lastBuildDate>
     <atom:link href="https://occitanpro.com/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://occitanpro.com/assets/logo.jpg</url>
       <title>Blog Occitan Pro</title>
       <link>https://occitanpro.com/blog/</link>
     </image>
+
+    <item>
+      <title>Comment booster vos recommandations en Occitanie</title>
+      <link>https://occitanpro.com/blog/developper-strategie-recommandation-occitanie/</link>
+      <guid isPermaLink="true">https://occitanpro.com/blog/developper-strategie-recommandation-occitanie/</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0200</pubDate>
+      <category>Réseau local</category>
+      <description>Dans les Hautes-Pyrénées, les TPE et artisans profitent d'un réseau d'affaires solide pour échanger des recommandations. Occitan Pro, basé à Tarbes et Orleix, propose des méthodes efficaces pour booster les échanges entre professionnels. Découvrez comment créer un système de recommandations gagnant grâce aux bonnes…</description>
+    </item>
 
     <item>
       <title>Pourquoi choisir une TPE artisanale dans le 65 ?</title>
