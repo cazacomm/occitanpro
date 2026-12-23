@@ -1,0 +1,8 @@
+# Configuration GitHub Pages (Jekyll)
+# Les fichiers internes ci-dessous ne sont pas servis sur occitanpro.com.
+# Ils ne contiennent aucun secret : la clé OpenAI reste dans les Secrets GitHub.
+exclude:
+  - BLOG_WORKFLOW.md
+  - blog-config.json
+  - scripts/
+  - README.md

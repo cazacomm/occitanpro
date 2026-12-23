@@ -81,16 +81,24 @@ jobs:
         id: generate
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          # Entrées passées par variables d'environnement (jamais injectées dans le
+          # script shell) pour éviter toute injection de commande.
+          REWRITE_SLUG: ${{ inputs.rewrite }}
+          DRY_RUN: ${{ inputs.dry_run }}
         run: |
           set +e
-          args=""
-          if [ -n "${{ inputs.rewrite }}" ]; then
-            args="--rewrite ${{ inputs.rewrite }}"
+          args=()
+          if [ -n "$REWRITE_SLUG" ]; then
+            if ! [[ "$REWRITE_SLUG" =~ ^[a-z0-9-]+$ ]]; then
+              echo "::error::Slug invalide (lettres minuscules, chiffres et tirets uniquement)."
+              exit 1
+            fi
+            args=(--rewrite "$REWRITE_SLUG")
           fi
-          if [ "${{ inputs.dry_run }}" = "true" ]; then
-            python scripts/generate-article.py --dry-run $args
+          if [ "$DRY_RUN" = "true" ]; then
+            python scripts/generate-article.py --dry-run "${args[@]}"
           else
-            python scripts/generate-article.py $args
+            python scripts/generate-article.py "${args[@]}"
           fi
           code=$?
           set -e
@@ -103,14 +111,16 @@ jobs:
 
       - name: Commit et push
         if: steps.generate.outputs.exit_code == '0' && inputs.dry_run != true
+        env:
+          REWRITE_SLUG: ${{ inputs.rewrite }}
         run: |
           if [ -z "$(git status --porcelain)" ]; then
             echo "::notice::Aucune modification à committer."
             exit 0
           fi
           git add -A
-          if [ -n "${{ inputs.rewrite }}" ]; then
-            msg="chore(blog): reecriture de ${{ inputs.rewrite }}"
+          if [ -n "$REWRITE_SLUG" ]; then
+            msg="chore(blog): reecriture de $REWRITE_SLUG"
           else
             msg="chore(blog): article auto du $(date -u +%Y-%m-%d)"
           fi
@@ -120,13 +130,17 @@ jobs:
 
       - name: Récapitulatif
         if: always()
+        env:
+          EXIT_CODE: ${{ steps.generate.outputs.exit_code }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+          REWRITE_SLUG: ${{ inputs.rewrite || '(aucune)' }}
         run: |
           {
             echo "### Blog auto — Occitan Pro"
             echo ""
-            echo "- Code de sortie du script : \`${{ steps.generate.outputs.exit_code }}\`"
-            echo "- Simulation : \`${{ inputs.dry_run || 'false' }}\`"
-            echo "- Réécriture : \`${{ inputs.rewrite || '(aucune)' }}\`"
+            echo "- Code de sortie du script : \`$EXIT_CODE\`"
+            echo "- Simulation : \`$DRY_RUN\`"
+            echo "- Réécriture : \`$REWRITE_SLUG\`"
             echo ""
             echo "Codes : \`0\` succès · \`78\` aucun sujet restant · \`1\` erreur."
           } >> "$GITHUB_STEP_SUMMARY"
