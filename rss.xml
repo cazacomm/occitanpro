@@ -6,13 +6,22 @@
     <description>Réseautage, recommandation entre professionnels et vie du club d'entrepreneurs des Hautes-Pyrénées.</description>
     <language>fr-FR</language>
     <copyright>Occitan Pro</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:00:00 +0200</lastBuildDate>
     <atom:link href="https://occitanpro.com/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://occitanpro.com/assets/logo.jpg</url>
       <title>Blog Occitan Pro</title>
       <link>https://occitanpro.com/blog/</link>
     </image>
+
+    <item>
+      <title>Découverte des métiers artisanaux florissants</title>
+      <link>https://occitanpro.com/blog/metiers-artisanat-florissants-hautes-pyrenees/</link>
+      <guid isPermaLink="true">https://occitanpro.com/blog/metiers-artisanat-florissants-hautes-pyrenees/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0200</pubDate>
+      <category>Réseau local</category>
+      <description>Les Hautes-Pyrénées, riche de son patrimoine et de sa diversité, voient émerger des métiers artisanaux en pleine expansion. Dans cette région dynamique, des artisans talentueux, souvent membres du réseau Occitan Pro, redéfinissent l'artisanat local. Découvrez comment ces métiers traditionnels évoluent et prospèrent…</description>
+    </item>
 
     <item>
       <title>Comment booster vos recommandations en Occitanie</title>

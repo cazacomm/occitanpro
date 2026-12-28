@@ -32,7 +32,7 @@
 
   <url>
     <loc>https://occitanpro.com/blog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -173,6 +173,13 @@
   <url>
     <loc>https://occitanpro.com/blog/developper-strategie-recommandation-occitanie/</loc>
     <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://occitanpro.com/blog/metiers-artisanat-florissants-hautes-pyrenees/</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
